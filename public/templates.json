@@ -1,0 +1,78 @@
+[
+  {
+    "id": "garden_edit",
+    "name": {
+      "en": "The Garden Edit",
+      "ja": "ガーデン・エディット",
+      "my": "The Garden Edit"
+    },
+    "description": {
+      "en": "A romantic garden-inspired invitation in warm ivory, muted sage and soft blush.",
+      "ja": "温かみのあるアイボリー、セージグリーン、柔らかなブラッシュカラーのロマンティックな招待状。",
+      "my": "Warm ivory၊ muted sage နှင့် soft blush တို့ဖြင့် ဖန်တီးထားသော romantic garden ဒီဇိုင်း။"
+    },
+    "previewImage": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=88&w=1600",
+    "seedFile": "templates/garden_edit.json",
+    "isDefault": true
+  },
+  {
+    "id": "modern_noir",
+    "name": {
+      "en": "Modern Noir",
+      "ja": "モダン・ノワール",
+      "my": "Modern Noir"
+    },
+    "description": {
+      "en": "A refined black, ivory and champagne-gold invitation with a contemporary luxury mood.",
+      "ja": "ブラック、アイボリー、シャンパンゴールドで仕上げた、現代的で洗練されたラグジュアリーデザイン。",
+      "my": "Black၊ ivory နှင့် champagne gold တို့ဖြင့် ဖန်တီးထားသော ခေတ်မီ luxury ဒီဇိုင်း။"
+    },
+    "previewImage": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=88&w=1600",
+    "seedFile": "templates/modern_noir.json"
+  },
+  {
+    "id": "coastal_pearl",
+    "name": {
+      "en": "Coastal Pearl",
+      "ja": "コースタル・パール",
+      "my": "Coastal Pearl"
+    },
+    "description": {
+      "en": "Airy pearl whites, misty blue and soft sand for a fresh seaside celebration.",
+      "ja": "パールホワイト、ミストブルー、サンドカラーで爽やかな海辺の祝宴を演出。",
+      "my": "Pearl white၊ misty blue နှင့် sand tone တို့ဖြင့် ပေါ့ပါးလန်းဆန်းသော ဒီဇိုင်း။"
+    },
+    "previewImage": "https://images.unsplash.com/photo-1519225421980-888cb6c1b1c0?auto=format&fit=crop&q=88&w=1600",
+    "seedFile": "templates/coastal_pearl.json"
+  },
+  {
+    "id": "secret_garden",
+    "name": {
+      "en": "The Secret Garden",
+      "ja": "シークレット・ガーデン",
+      "my": "The Secret Garden"
+    },
+    "description": {
+      "en": "An immersive garden-inspired invitation with a floral-arch cover, botanical details and an editorial paper-like layout.",
+      "ja": "花々のアーチ、ボタニカルな装飾、紙の質感を生かしたエディトリアルなガーデンウェディング招待状。",
+      "my": "ပန်းပွင့်အဝိုင်းတံခါး၊ botanical အလှဆင်မှုများနှင့် editorial paper texture ပါဝင်သော romantic garden ဒီဇိုင်း။"
+    },
+    "previewImage": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=88&w=1600",
+    "seedFile": "templates/secret_garden.json"
+  },
+  {
+    "id": "minimalist_muse",
+    "name": {
+      "en": "Minimalist Muse",
+      "ja": "ミニマリスト・ミューズ",
+      "my": "Minimalist Muse"
+    },
+    "description": {
+      "en": "Understated modern elegance with warm white, stone and soft taupe.",
+      "ja": "ウォームホワイト、ストーン、柔らかなトープでまとめた控えめでモダンなエレガンス。",
+      "my": "Warm white၊ stone နှင့် soft taupe တို့ဖြင့် သန့်ရှင်းရိုးရှင်းသော modern ဒီဇိုင်း။"
+    },
+    "previewImage": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=88&w=1600",
+    "seedFile": "templates/minimalist_muse.json"
+  }
+]
