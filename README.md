@@ -33,10 +33,10 @@ Commit your changes and push to GitHub.
 ```bash
 git add public/wedding-data.json
 git commit -m "Update wedding details"
-git push origin main
+git push origin master
 ```
 
-Your website will automatically update on GitHub Pages.
+In the repository’s **Settings → Pages**, set **Source** to **GitHub Actions**. The Deploy to GitHub Pages workflow runs on pushes to `master`. You can also start it from the **Actions** tab using **Run workflow**.
 
 ---
 

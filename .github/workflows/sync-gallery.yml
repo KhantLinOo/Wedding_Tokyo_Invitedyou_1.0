@@ -2,7 +2,7 @@ name: Sync Gallery Count
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - 'public/photos/**/gallery*.jpg'
 

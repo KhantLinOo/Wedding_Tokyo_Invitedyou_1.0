@@ -2,12 +2,12 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [ main ]
+    branches: [ master ]
   workflow_dispatch:
   workflow_run:
     workflows: ["Sync Wedding Couples", "Sync Photos from Drive"]
     types: [completed]
-    branches: [main]
+    branches: [master]
 
 concurrency:
   group: pages
